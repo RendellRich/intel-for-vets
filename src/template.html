@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>__NAME__</title>
+<meta name="claude:search" content="A plain checklist of benefits, grants, free services and discounts for veterans and their families, nationwide and in Florida. A person answers up to six optional questions and gets a matched list with amounts, who may qualify and official links. White page with an olive header and yellow accents.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Benefits, grants and free help veterans and families often miss. Six optional questions, no account, official links.">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Overpass;src:url(data:font/woff2;base64,__FONT__) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14170f);--ink:light-dark(#1d2116,#eef0e6);--soft:light-dark(#575d4c,#b3b9a4);--line:light-dark(#d9dccf,#383d2e);--olive:light-dark(#3d4a26,#2b351b);--link:light-dark(#3d4a26,#d3deb0);--tint:light-dark(#f3f4ec,#1d2116);--yel:#f7c934}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Overpass,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+.in{max-width:1080px;margin:auto;padding-inline:20px}
+a{color:var(--link);text-underline-offset:3px}
+h1,h2,h3,p,ul,fieldset{margin:0;padding:0}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.05;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(25px,3.4vw,34px);line-height:1.15;font-weight:800}
+h3{font-size:22px;line-height:1.2;font-weight:750}
+:focus-visible{outline:3px solid var(--yel);outline-offset:2px;box-shadow:0 0 0 2px #1d2116}
+#draft{background:var(--yel);color:#1d2116;padding:8px 0;font-size:15px}
+#crisis{background:#1d2116;color:#fff;padding:10px 0;font-size:16px}#crisis a{color:#fff;font-weight:700}
+header{background:var(--olive);color:#fff;padding:26px 0 56px}
+.name{font-weight:800;font-size:20px;margin-bottom:34px}
+header p.lead{font-size:20px;max-width:56ch;margin-top:14px}
+#ask{background:var(--bg);color:var(--ink);border-radius:10px;padding:26px;margin-top:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px}
+fieldset{border:0}legend,.lab{font-weight:750;font-size:18px;margin-bottom:8px;padding:0;display:block}
+legend small,.lab small{font-weight:400;color:var(--soft);font-size:15px}
+.wide{grid-column:1/-1}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative;display:flex;align-items:center;min-height:44px;padding:8px 14px;border:1.5px solid var(--line);border-radius:8px;font-size:16px;line-height:1.2;cursor:pointer}
+.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opts label:hover{border-color:var(--soft)}
+.opts label:has(:checked){background:var(--yel);border-color:var(--yel);color:#1d2116;font-weight:700}
+.opts label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;min-height:44px;padding:8px 12px;width:100%}
+.go{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;border-top:1px solid var(--line);padding-top:20px}
+button,.btn{font:inherit;font-weight:750;font-size:17px;min-height:46px;padding:9px 20px;border-radius:8px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.btn{background:var(--yel);border-color:var(--yel);color:#1d2116}
+.go p{font-size:15px;color:var(--soft);flex:1 1 260px}
+.band{padding-block:52px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}.top p{color:var(--soft);max-width:60ch;margin-top:8px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.group{font-size:20px;font-weight:800;margin-top:44px;padding-bottom:10px;border-bottom:3px solid var(--ink)}
+summary.group{cursor:pointer;min-height:44px}
+.f{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:14px 44px;padding:28px 0;border-bottom:1px solid var(--line)}
+.f p{max-width:62ch}
+.amt{font-weight:750;margin-top:8px!important}.amt span{background:var(--yel);color:#1d2116;padding:3px 8px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone;line-height:1.7}
+.d{margin-top:10px!important}
+.f ul{padding-left:20px;margin-bottom:14px}.f li{margin-bottom:3px}
+.f b{display:block;font-size:16px}
+.f .r p+b,.f .r p{margin-bottom:0}.f .r p{margin-bottom:14px}
+.links{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:16px}
+.chk{font-size:14.5px;color:var(--soft);margin-top:10px!important}
+.none{padding:26px 0}
+.help{background:var(--tint)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px}.cols p,.cols ul{margin-top:12px}.cols ul{padding-left:20px}.cols li{margin-bottom:8px}
+.disc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;list-style:none;margin-top:22px}
+.disc li{border-top:1px solid var(--line);padding:16px 0}.disc a{font-weight:750;font-size:18px}.disc p{margin-top:2px}.disc .w{color:var(--soft);font-size:16px}
+footer{background:var(--olive);color:#fff;padding:36px 0 44px;font-size:16px}footer p{max-width:74ch;margin-bottom:12px}footer a{color:#fff}
+[hidden]{display:none!important}
+@media(max-width:760px){body{font-size:16.5px}#ask,.f,.cols,.disc{grid-template-columns:minmax(0,1fr)}#ask{padding:20px 16px;margin-inline:-6px;gap:24px}header{padding-bottom:28px}.name{margin-bottom:22px}.band{padding-block:38px}.cols{gap:34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{:root{color-scheme:light}#draft,header,.acts,.help .noprint,#crisis+*{display:none}header{display:none!important}body{font-size:11pt}.f{break-inside:avoid;padding:12px 0;gap:4px 24px}.band{padding-block:12px}#crisis{background:none;color:#000;padding:0}#crisis a{color:#000}.f a[href]::after{content:" (" attr(href) ")";font-size:9pt;font-weight:400;overflow-wrap:anywhere}.btn{background:none;border:0;padding:0;min-height:0;color:#000;display:inline}.amt span{background:none;padding:0}footer{background:none;color:#000;padding:10px 0}}
+</style>
+</head>
+<body>
+__DRAFT__
+<div id="crisis"><div class="in">In crisis, or worried about a veteran? Call <a href="tel:988">988</a>, then press 1. Or text <a href="sms:838255">838255</a>. Free, any time.</div></div>
+<header><div class="in">
+<p class="name">__NAME__</p>
+<h1>Benefits veterans and families often miss</h1>
+<p class="lead">Money, care, free services and discounts, nationwide and in Florida. Answer what you like and skip the rest.</p>
+<form id="ask">
+<fieldset class="wide"><legend>Who are you?</legend><div class="opts" data-q="who">__WHO__</div></fieldset>
+<div><label class="lab" for="st">Which state do you live in?</label><select id="st"><option value="">Choose a state</option>__STATES__</select></div>
+<div><label class="lab" for="rate"><span class="vet">Your</span> VA disability rating</label><select id="rate"><option value="">Not sure</option>__RATE__</select></div>
+<fieldset><legend>When did <span class="you">you</span> serve? <small>Pick all that fit</small></legend><div class="opts" data-q="era">__ERA__</div></fieldset>
+<div><label class="lab" for="dis"><span class="vet">Your</span> type of discharge</label><select id="dis"><option value="">Rather not say</option>__DIS__</select></div>
+<fieldset class="wide"><legend>What would help most? <small>Pick all that fit</small></legend><div class="opts" data-q="need">__NEED__</div></fieldset>
+<div class="wide go"><a class="btn" id="show" href="#list">Show my list</a><button type="reset">Start over</button><p>No account. Your answers stay on this page and are gone when you close it.</p></div>
+</form>
+</div></header>
+<main>
+<section class="band" id="list"><div class="in">
+<div class="top"><div><h2 id="count" aria-live="polite">__N__ finds to look through</h2><p id="note">Most useful first. These are things you may qualify for. Each program makes the final decision.</p></div>
+<div class="acts"><button type="button" id="copy">Copy my list</button>__PRINT__</div></div>
+<div id="out">__CARDS__</div>
+</div></section>
+<section class="band help"><div class="in cols">
+<div><h2>Get free help with a VA claim</h2>
+<p>Accredited helpers file VA claims at no cost. We can't help with claims ourselves.</p>
+<ul><li><a href="https://www.va.gov/resources/va-accredited-representative-faqs/">Find an accredited helper</a> on VA.gov</li><li>In Florida, call the state office at <a href="tel:7273197440">727-319-7440</a>, or your county veteran service office</li><li>Call VA at <a href="tel:8008271000">800-827-1000</a></li></ul></div>
+<div><h2>Watch for scams</h2>
+<ul><li>No one may charge you to prepare a first VA claim. <a href="https://www.va.gov/VSAFE">VA's fraud page</a></li><li>Never pay a fee to get a grant. Fake veteran grants show up in Facebook and TikTok ads. <a href="https://consumer.ftc.gov/consumer-alerts/2026/11/three-new-tactics-scammers-use-go-after-va-benefits">FTC warning</a></li><li>Don't sell your future VA pay for cash now</li><li>Copy phone numbers from VA.gov. Scammers use numbers that look almost the same</li></ul></div>
+</div></section>
+<section class="band"><div class="in"><h2>Discounts worth asking for</h2><p class="chk">Checked __DAY__</p><ul class="disc">__DISC__</ul></div></section>
+</main>
+<footer><div class="in">
+<p>This site isn't part of VA or any government agency. It gives information, not legal, tax or medical advice.</p>
+<p>No ads, no paid links and no tracking. Amounts and rules change, so check the official page before you count on anything.</p>
+</div></footer>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],out=$('#out'),all=$$('.f');
+const now=new Date(),day=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
+// A find or discount past its recheck date hides itself until someone reads the page again.
+const live=all.filter(f=>f.dataset.until>=day);
+$$('.disc li').forEach(l=>{l.hidden=l.dataset.until<day});
+const vals=q=>$$(`[data-q=${q}] :checked`).map(i=>i.value);
+// Highest rating in each range, so a range never hides something its top end could get.
+const TOP={none:-1,0:0,10:20,30:40,50:60,70:90,100:100,pt:100};
+const OKDIS={H:'H',G:'HG',N:'HGOB'};
+function fits(d,a){
+  const w=a.who;
+  if(w&&!d.who.includes(w)&&(w==='W'||!d.who.includes('V')))return false;
+  if(d.st&&a.st&&a.st!==d.st)return false;
+  if(a.rate&&(w!=='W'||d.rw)){
+    const t=TOP[a.rate],v=!w||w==='V'||d.who.includes('V')&&!d.who.includes(w);
+    if(d.min!==undefined&&t<+d.min)return false;
+    if(d.max!==undefined&&(a.rate==='100'||a.rate==='pt'))return false;
+    if(d.pt&&t<100)return false;
+  }
+  if(a.era.length&&d.era){
+    if(d.era==='911'&&!a.era.some(e=>e==='5'||e==='6'))return false;
+    if(d.era==='war'&&a.era.every(e=>e==='3'))return false;
+    if(d.era==='new'&&!a.era.some(e=>e==='5'||e==='6'))return false;
+  }
+  if(a.dis&&d.dis&&!OKDIS[d.dis].includes(a.dis))return false;
+  if(a.dis&&d.only&&!d.only.includes(a.dis))return false;
+  return true;
+}
+function answers(){return{who:vals('who')[0]||'',st:$('#st').value,rate:$('#rate').value,era:vals('era'),dis:$('#dis').value,need:vals('need')}}
+let shown=live;
+function draw(){
+  const a=answers(),me=!a.who||a.who==='V';
+  $$('.vet').forEach(e=>e.textContent=me?'Your':"The veteran's");$$('.you').forEach(e=>e.textContent=me?'you':'the veteran');
+  const topic=f=>a.need.filter(n=>f.dataset.t.split(' ').includes(n)).length;
+  // Direct = the find is for the person answering, not only for the veteran they help.
+  const direct=f=>!a.who||f.dataset.who.includes(a.who);
+  const known=f=>{const d=f.dataset;return(d.st&&a.st?1:0)+(a.dis&&d.only?2:0)+(a.rate&&(d.min>0||d.pt)?1:0)};
+  const rank=f=>+f.dataset.w+known(f);
+  const hit=live.filter(f=>fits(f.dataset,a)).sort((x,y)=>rank(y)-rank(x));
+  const g=[];
+  if(a.need.length){g.push(['What you asked for',hit.filter(f=>topic(f)&&direct(f))]);g.push(['For the veteran, on what you asked for',hit.filter(f=>topic(f)&&!direct(f))]);g.push(['Also worth a look',hit.filter(f=>!topic(f)&&direct(f))]);g.push(['Also for the veteran',hit.filter(f=>!topic(f)&&!direct(f))])}
+  else{g.push([me?'':'For you',hit.filter(direct)]);g.push(['For the veteran',hit.filter(f=>!direct(f))])}
+  out.textContent='';shown=[];
+  for(const[t,l]of g){
+    if(!l.length)continue;
+    // Extra groups start folded so the asked-for list stays short.
+    const fold=t.startsWith('Also')&&out.children.length,box=fold?document.createElement('details'):out;
+    if(fold){const s=document.createElement('summary');s.className='group';s.textContent=t+' ('+l.length+')';box.append(s);out.append(box)}
+    else if(t){const h=document.createElement('p');h.className='group';h.setAttribute('role','heading');h.setAttribute('aria-level','3');h.textContent=t+' ('+l.length+')';out.append(h)}
+    l.forEach(f=>{box.append(f);shown.push(f)});
+  }
+  const any=a.who||a.st||a.rate||a.era.length||a.dis||a.need.length,n=hit.length;
+  $('#count').textContent=any?(n===1?'1 find you may qualify for':n+' finds you may qualify for'):n+' finds to look through';
+  let note='Most useful first. Each program makes the final decision.';
+  if(a.st&&a.st!=='FL')note='Most useful first. For now we list nationwide help and Florida programs only, so ask your state veterans office what else it offers.';
+  if('OB'.includes(a.dis)&&a.dis)note+=' VA looks at each discharge on its own, so apply even if someone told you no.';
+  if(a.dis==='D')note+=' A dishonorable discharge closes most VA benefits. Free accredited help and a discharge review are the places to start.';
+  $('#note').textContent=note;
+  if(!n){const p=document.createElement('p');p.className='none';p.textContent=live.length?'Nothing on our list fits those answers. Try clearing one, or call a free accredited helper below.':'Our list is being rechecked. Please come back soon.';out.append(p)}
+}
+$('#ask').addEventListener('change',draw);
+$('#ask').addEventListener('reset',()=>setTimeout(draw));
+$('#ask').addEventListener('submit',e=>{e.preventDefault();location.hash='list'});
+$('#copy').addEventListener('click',async e=>{
+  const b=e.target,t=shown.map(f=>[f.querySelector('h3').textContent,f.querySelector('.amt').textContent.trim(),f.querySelector('.d').textContent,'Who may qualify: '+f.querySelector('.who').textContent,f.querySelector('.btn').href].join('\n')).join('\n\n');
+  try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Copy was blocked'}
+  setTimeout(()=>b.textContent='Copy my list',2500);
+});
+const pr=$('#print');if(pr)pr.addEventListener('click',()=>print());
+addEventListener('beforeprint',()=>$$('details').forEach(d=>d.open=true));
+draw();
+}
+</script>
+</body>
+</html>

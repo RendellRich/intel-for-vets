@@ -1,0 +1,42 @@
+@discounts-home-depot
+N Home Depot
+D 10% off many items, up to $400 a year.
+W Veterans, serving members and spouses.
+@discounts-lowes
+N Lowe's
+D 10% off full-price items, with no yearly limit.
+W Veterans, serving members and spouses.
+@discounts-apple
+N Apple
+D 10% off in Apple's veterans and military store.
+W Veterans, serving members and family in the same home.
+@discounts-allegiant
+N Allegiant Air
+D Up to 2 free checked bags each, a free carry-on and early boarding. Domestic flights only.
+W Veterans, and family on the same booking.
+@discounts-amtrak
+N Amtrak
+D 10% off the lowest fare on most trains.
+W Veterans with a veteran ID card.
+@discounts-exchange-online
+N Military Exchange online
+D Tax-free shopping for life at ShopMyExchange.com.
+W Veterans with an honorable discharge.
+L https://www.shopmyexchange.com
+@discounts-xfinity
+N Xfinity
+D One free mobile line for 24 months. Offer ends March 21, 2027.
+W Xfinity internet customers who are veterans or family.
+@discounts-tmobile
+N T-Mobile
+D Lower prices on some phone plans. Ask for the full monthly total in writing.
+W Veterans who are the account holder.
+@discounts-shades-of-green
+N Shades of Green at Disney World
+D A military-run hotel on Disney property.
+W Veterans with a service-connected rating, Purple Heart recipients, former POWs, retirees, serving members and VA-approved family caregivers. Any honorably discharged veteran in January and September.
+@federal-tsa-precheck-disabled
+N TSA PreCheck
+D Free enrollment for faster airport screening.
+W Veterans in VA health care with service-connected permanent blindness, or paralysis or limb loss that needs a VA-issued wheelchair or prosthetic limb. A 100% rating alone isn't enough.
+L https://www.va.gov/resources/how-you-can-get-tsa-precheck-for-free-as-a-veteran-with-a-disability/

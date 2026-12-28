@@ -1,0 +1,4 @@
+preview/
+shots/
+*.xlsx
+__pycache__/
