@@ -4,7 +4,7 @@ D 10% off many items, up to $400 a year.
 W Veterans, serving members and spouses.
 @discounts-lowes
 N Lowe's
-D 10% off full-price items, with no yearly limit.
+D 10% off full-price items, with no yearly limit. Not for lumber, major appliances, sale items or services.
 W Veterans, serving members and spouses.
 @discounts-apple
 N Apple
@@ -20,16 +20,16 @@ D 10% off the lowest fare on most trains.
 W Veterans with a veteran ID card.
 @discounts-exchange-online
 N Military Exchange online
-D Tax-free shopping for life at ShopMyExchange.com.
-W Veterans with an honorable discharge.
-L https://www.shopmyexchange.com
+D Tax-free online shopping for life. No uniforms, alcohol or tobacco.
+W Veterans with an honorable discharge. For the veteran only, not family.
+L https://www.militaryonesource.mil/benefits/veterans-online-shopping-benefit/
 @discounts-xfinity
 N Xfinity
-D One free mobile line for 24 months. Offer ends March 21, 2027.
+D One free mobile line for 24 months and NOW TV free for a year. Offer ends March 21, 2027.
 W Xfinity internet customers who are veterans or family.
 @discounts-tmobile
 N T-Mobile
-D Lower prices on some phone plans. Ask for the full monthly total in writing.
+D 4 lines for $100 a month with AutoPay, or $140 without it. Taxes and fees are extra.
 W Veterans who are the account holder.
 @discounts-shades-of-green
 N Shades of Green at Disney World

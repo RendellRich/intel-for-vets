@@ -6,9 +6,9 @@ D Extra VA pay on top of your regular disability pay when service cost you the u
 - Can be paid more than once, for more than one loss
 - Covers a hand, a foot, sight in one eye, a reproductive organ, breast tissue and more
 W Veterans with a service-connected loss, or loss of use, of a listed body part. There is no minimum rating.
-C VA should look for this on its own, but it can be missed. Name the loss of use on the claim.
+C Name the loss of use on your claim. The law caps the combined total.
 L https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/
-M Read the rule | https://www.law.cornell.edu/cfr/text/38/3.350
+M Read the rule | https://www.ecfr.gov/current/title-38/section-3.350
 
 @va-smc-s | bills | V | min=100 dis=N w=4
 N Extra pay above the 100% rate (SMC-S, housebound)
@@ -16,10 +16,10 @@ A $4,567.24 a month for a veteran alone
 D A higher monthly rate for veterans with one very serious condition plus others, or who mostly can't leave home.
 - Pays more than the regular 100% rate
 - Adds to the rate if you have a spouse, children or parents who depend on you
-W Veterans with one single condition rated 100% (TDIU for one condition can count), plus either other separate conditions that combine to 60%, or being permanently housebound because of service.
+W Veterans with one single condition rated 100%, plus either other separate conditions that combine to 60%, or being permanently housebound because of service.
 C A combined 100% made of several smaller ratings is not enough by itself.
 L https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/
-M Read the rule | https://www.law.cornell.edu/cfr/text/38/3.350
+M Read the rule | https://www.ecfr.gov/current/title-38/section-3.350
 
 @gaps-guard-reserve-training-injury | bills health | V | dis=N w=4
 N VA disability pay for Guard and Reserve training injuries
@@ -27,20 +27,22 @@ A Depends on the rating
 D You can get VA disability pay for an injury at drill or annual training, even if you never deployed.
 - Monthly pay, based on your rating
 - Counts injuries from drill weekends and annual training
+- Trips straight to or from training can count
 - Can also open the door to VA care for that condition
 W Guard and Reserve members with a lasting disability from training. For drill weekends, it must come from an injury, heart attack or stroke. For annual training, illness can count too.
 C An injury with no report on file is hard to prove. Ask for your line-of-duty report.
-L https://www.benefits.va.gov/COMPENSATION/types-disability.asp
+L https://www.va.gov/disability/eligibility/
+M Read the training rule | https://www.ecfr.gov/current/title-38/section-3.6
 
 @va-temp-100-convalescence | bills health | V | min=0 max=90 dis=N w=3
 N 100% pay while you heal from surgery
-A The 100% rate for a set time
+A The 100% rate for 1 to 3 months
 D VA can pay you at the 100% rate for a while after surgery or a cast.
 - Raises your monthly pay while you recover
-- Counts even if a private hospital did the surgery
-W Veterans recovering from surgery, or with a joint held still by a cast, for a service-connected condition.
-C File soon after surgery, with the surgeon's note on how long recovery takes.
-L https://www.benefits.va.gov/COMPENSATION/claims-special-index.asp
+- Lasts 1 to 3 months, and up to 3 more if your case is severe
+W Veterans whose surgery for a service-connected condition needs at least 1 month of recovery or left severe problems, or who have a major joint held still by a cast.
+C VA asks for care at a VA hospital, an approved hospital or an outpatient center. If yours was somewhere else, ask VA first.
+L https://www.va.gov/disability/eligibility/special-claims/temporary-increase-after-surgery-or-cast/
 
 @va-clothing-allowance | bills | V | min=0 dis=N w=4
 N Yearly clothing allowance
@@ -49,19 +51,21 @@ D Money to replace clothes worn out by a brace, artificial limb, wheelchair or s
 - Pays once a year
 - Up to 4 allowances a year if more than one device or medicine applies
 W Veterans whose service-connected condition needs a device or skin medicine that damages clothing.
-C File by August 1. It repeats on its own if nothing changes.
+C File by August 1, 2027. It repeats on its own if nothing changes.
 L https://www.va.gov/disability/eligibility/special-claims/clothing-allowance/
 
-@va-pension-aid-attendance | bills health | V | dis=N era=war w=5
+@va-pension-aid-attendance | bills health | VW | dis=N era=war w=5
 N Aid and Attendance (added to VA Pension)
 A Income limit of $30,141 a year for a veteran alone
-D A higher VA Pension for wartime veterans who need daily help. A smaller increase is for those who mostly can't leave home.
+D A higher VA pension for wartime veterans, and survivors on a VA pension, who need daily help. A smaller increase is for those who mostly can't leave home.
 - Raises your income to a set yearly limit
-- The limit is $35,730 with one dependent
-- If you are housebound only, it is $22,081 alone or $27,672 with one dependent
-W Veterans with low income who served at least one day in wartime, meet the other pension rules, and need help with daily living. Net worth must be under $169,593.
+- For a veteran with one dependent, the limit is $35,730
+- If housebound only, it is $22,081 alone or $27,672 with one dependent
+- For a surviving spouse alone, it is $19,371 with daily help, or $14,813 if housebound
+W Veterans with low income who served at least one day in wartime and meet the other pension rules, or survivors on a VA pension, who need help with daily living. Net worth must be under $169,593.
 C VA looks back 3 years at money or property you gave away.
-L https://www.va.gov/pension/veterans-pension-rates/
+L https://www.va.gov/pension/aid-attendance-housebound/
+M See the rates | https://www.va.gov/pension/veterans-pension-rates/
 
 @va-tdiu | bills work | V | min=10 max=90 dis=N w=5
 N Pay at the 100% rate when you can't work (TDIU)
@@ -90,8 +94,8 @@ D A lump sum for people badly hurt while covered by military life insurance, on 
 - Paid once, not monthly
 - Covers injuries back to October 7, 2001
 - You can appeal if the first answer is no
-W People covered by SGLI when hurt, who had a listed loss within 2 years and lived at least 7 full days after the injury.
-C Many first claims are denied.
+W People covered by SGLI when hurt, who had a listed loss within 2 years and lived at least 7 full days after the injury. For injuries from October 7, 2001 to November 30, 2005, you didn't need SGLI coverage.
+C On April 14, 2023, VA added limb reconstruction, some inpatient care and therapeutic passes. If you were turned down for one of these before, you can file again.
 L https://www.va.gov/life-insurance/options-eligibility/tsgli/
 
 @va-travel-pay | bills health | V | dis=N w=4
@@ -101,9 +105,9 @@ D VA pays you back for trips to VA or VA-approved appointments.
 - Covers mileage, tolls and parking
 - Can cover some meals and lodging if approved first
 W Veterans rated 30% or more, on a VA pension, with low income, or going for a service-connected condition or a VA claim exam.
-C File within 30 days of the visit. A small deductible applies, up to $18 a month.
-L https://www.va.gov/resources/reimbursed-va-travel-expenses-and-mileage-rate/
-M File for travel pay | https://www.va.gov/health-care/file-travel-pay-reimbursement/
+C File within 30 days of the visit. Later claims are usually denied. A small deductible applies, up to $18 a month.
+L https://www.va.gov/health-care/file-travel-pay-reimbursement/
+M See the rates | https://www.va.gov/resources/reimbursed-va-travel-expenses-and-mileage-rate/
 
 @federal-retro-rating-tax-refund | bills | V | min=0 w=4
 N Tax refund after a backdated VA rating
@@ -112,7 +116,7 @@ D If VA backdates your rating, you may get back federal tax you paid on military
 - Can cover several past years
 - Gives one extra year to file, even when the normal limit has passed
 W Mostly military retirees who paid tax on retired pay that should have been partly tax-free.
-C File within one year of the VA decision, or the normal 3-year limit if that is later. It doesn't help if you had no taxable retired pay. The extra year doesn't cover tax years that began more than 5 years before the decision.
+C The extra year is only for VA rating decisions. File within one year of the VA decision, or the normal 3-year limit if that is later. It doesn't help if you had no taxable retired pay. The extra year doesn't cover tax years that began more than 5 years before the decision.
 L https://www.irs.gov/individuals/military/frequently-asked-questions-regarding-disabled-veterans-pension-income
 
 @family-add-dependents | bills family | VS | min=30 dis=N w=4
@@ -122,7 +126,7 @@ D Veterans rated 30% or more get a higher monthly payment for family who depend 
 - Counts a spouse, children and students 18 to 23
 - Can count disabled adult children and parents you care for
 W Veterans with a combined rating of 30% or more.
-C File within 1 year of a marriage, birth or adoption to get back pay to that date. Report a divorce quickly or you may owe money.
+C File within 1 year of a marriage, birth or adoption to get back pay to that date. Confirm your dependents every 8 years (Form 21-0538) or VA drops them. Report a divorce quickly or you may owe money.
 L https://www.va.gov/manage-dependents/
 
 @federal-tpd-discharge | bills school | V | min=100 w=5
@@ -130,10 +134,11 @@ N Federal student loans wiped out
 A Your full remaining balance
 D Federal student loans can be canceled for veterans VA has found totally disabled.
 - Covers Direct, FFEL and Perkins loans
-- No doctor's form needed when you use a VA decision
+- Refunds payments made since VA's decision took effect
+- Applying can pause your payments for 120 days
 W Veterans rated 100% for service-connected conditions, or paid at the 100% rate because they can't work (TDIU).
-C Private loans aren't covered. Some states may tax the canceled amount.
-L https://studentaid.gov/sites/default/files/TotalandPermanentDisabilityDischargeApplication-en-us.pdf
+C Some veterans get it automatically. Private loans aren't covered. Some states may tax the canceled amount.
+L https://studentaid.gov/manage-loans/forgiveness-cancellation/disability-discharge
 
 @grants-t2t-case-management | bills home | V | dis=N w=5
 N Tunnel to Towers help with rent and housing
@@ -149,11 +154,11 @@ L https://t2t.org/homeless-veteran-program/national-case-management-network/
 @va-ssvf | bills home | VSCW | dis=N w=5
 N Rent and housing help for veteran families (SSVF)
 A Set case by case
-D Local nonprofits paid by VA help low-income veteran families keep or find a home.
-- Can help with rent, deposits and utilities
-- Gives you a case worker
-W Low-income veteran families who are homeless or about to lose their home.
-C Money runs low in some areas. Call 877-424-3838 before the eviction date. It is free, day or night.
+D Local nonprofits paid by VA help low-income veteran families who are homeless, or about to be.
+- A case worker and a housing plan
+- Short-term money help, set case by case
+W Low-income veteran families who are homeless, or who would lose all housing within about 30 days.
+C This isn't the same as eviction prevention. Call 877-424-3838 as soon as you see you may have nowhere to go. It is free, day or night.
 L https://department.va.gov/homeless/supportive-services-for-veteran-families/
 
 @grants-project-vetrelief | bills home | VS | st=FL dis=G w=4
@@ -162,30 +167,31 @@ A About $2,000 on average, one time
 D A Florida charity pays a bill for you after a sudden hardship.
 - Rent, mortgage or utilities for up to one month
 - Some urgent health costs and emergency travel
-W Veterans, active-duty members and close family who have lived in Florida at least 120 days and had a recent setback such as job loss, illness or a storm.
-C Apply early. Bills more than 30 days past due are turned down, and so are homes already in eviction.
-L https://projectvetrelief.org/application/
+W Veterans with an honorable or general discharge, active-duty members and some close family, who have lived in Florida at least 120 days in a row and had a recent setback such as job loss, illness or a storm.
+C The office is closed until January 3, 2027, so nothing is reviewed before then. Bills more than 30 days past due, and homes already in eviction or foreclosure, may be turned down. With a general discharge, ask first.
+L https://projectvetrelief.org/financial-aid/
+M Apply | https://projectvetrelief.org/application/
 
 @family-hope-fund | bills family teeth | SCGW | w=5
-N Hidden Heroes Hope Fund for caregivers
-A Up to $2,500 a month for rent, for about 3 months
-D Emergency money for the person who cares for a veteran.
-- Rent, power bills and car repair
-- Medical and dental bills
-- Counseling and appliances
-W Verified caregivers of a veteran or service member, or someone who cared for one who died in the last 12 months. Household income of $150,000 or less.
-C Funds can run out.
-L https://hiddenheroes.org/hopefund
+N Emergency bill help for caregivers (Bob Hope program)
+A Set by need. Rent or mortgage help is capped at $2,500 a month
+D Emergency help with bills for the person who cares for a veteran or service member.
+- Rent or mortgage, power bills and car costs
+- Medical, dental and counseling bills
+- Paid to the landlord, shop or lender, not to you
+W Caregivers 18 or older of a wounded, ill or injured veteran or service member, or someone who gave care in the last 12 months to one who has died. Household income is generally $150,000 or less. No VA rating needed.
+C It depends on available funds. For a shutoff notice, no food or a disaster, the page explains how to ask for urgent support.
+L https://hiddenheroes.org/get-immediate-help/hopefund/
 M Read the rules (PDF) | https://hiddenheroes.org/wp-content/uploads/2026/03/Hope-Fund-Criteria-Consolidate_FINAL_Feb2026.pdf
 
 @florida-support-line | bills health family | VSCGW | st=FL w=3
 N Florida Veterans Support Line
-A Free, any time
-D Call 2-1-1 to talk with someone who is often a veteran too.
-- Points you to counseling, housing, food and money help
-W Any Florida veteran or family member.
-L https://www.veteransflorida.org/hubfs/FDVA%20Benefits%20Guide%202026.pdf
-T See the state guide (PDF)
+A Call 1-844-693-5838 or 2-1-1
+D Florida's phone line for veterans who need support or a place to start.
+- One number to call when you need support
+W Florida veterans and their families can call.
+C This is not the crisis line. In danger? Call 988 and press 1, or 911.
+L https://floridavets.org/mental-health-and-substance-abuse/
 
 @va-hisa | home health | V | dis=N w=5
 N Home changes for medical needs (HISA)
@@ -195,7 +201,7 @@ D VA helps pay for home changes your doctor says you need.
 - Built-in ramps
 - Wider doors
 W Veterans with a VA prescription for the change. The larger amount is for a service-connected disability, or one condition rated 50% or more by itself.
-C Get approval before any work starts. The amount is a lifetime total.
+C Our advice: get approval before any work starts. The amount is a lifetime total.
 L https://www.prosthetics.va.gov/psas/hisa2.asp
 
 @va-funding-fee | home bills | VW | dis=N rmin=0 w=5
@@ -216,7 +222,8 @@ D Florida drops the property tax on the home of a veteran who is totally and per
 - A surviving spouse may be able to keep it
 W Honorably discharged veterans with a service-connected total and permanent disability who own and live in a Florida home.
 C Apply with your county property appraiser, usually by March 1. You can file before the VA letter arrives.
-L https://m.flsenate.gov/Statutes/196.081
+L https://floridavets.org/benefits-services/housing/
+M Read the law | https://www.flsenate.gov/Laws/Statutes/2026/196.081
 
 @florida-property-5000-10pct | home bills | VW | st=FL min=10 dis=G w=2
 N $5,000 off your Florida taxable property value
@@ -225,15 +232,17 @@ D A small property tax cut for Florida veterans rated 10% or more.
 - Takes $5,000 off the taxable value each year
 - State guidance says it isn't limited to your main home
 W Florida residents discharged under honorable conditions with a 10% or higher service disability. An unremarried surviving spouse can also claim it.
-C Apply with your county property appraiser, usually by March 1.
-L https://www.floridarevenue.com/property/Documents/pt109.pdf
+C Apply with your county property appraiser, usually by March 1. You can apply before the VA papers arrive.
+L https://floridavets.org/benefits-services/housing/
+M State guide (PDF) | https://www.floridarevenue.com/property/Documents/pt109.pdf
 
 @va-sah-grant | home | V | dis=N w=3
 N Grant for an adapted home (SAH)
-A Up to $133,042
+A Up to $133,042 through September 30, 2027
 D A grant, not a loan, to buy, build or change a home for a severe disability.
 - Can be used up to 6 times until it runs out
 - Works for a home you own now or will own
+- A smaller grant (SHA), up to $26,654, covers loss of both hands, certain burns and breathing injuries
 W Veterans with a qualifying service-connected disability, such as ALS, loss of use of more than one limb, or blindness in both eyes.
 C The type of disability decides it, not the percent.
 L https://www.va.gov/housing-assistance/disability-housing-grants/
@@ -246,7 +255,7 @@ D A veteran who gets ALS at any time after service is treated as fully service-c
 - An ALS coordinator at each VA medical center
 - Can open housing, vehicle and caregiver help
 W Veterans with ALS who served at least 90 days in a row. No combat or deployment is needed.
-C ALS moves fast. File right away and ask for home, car and caregiver help at the same time.
+C ALS moves fast. File right away and ask for home, car and caregiver help at the same time. If the discharge wasn't honorable, ask VA for a Character of Discharge review.
 L https://www.va.gov/health/als.asp
 
 @gaps-ms-seven-year-rule | health bills | V | dis=N w=3
@@ -255,20 +264,20 @@ A Depends on the rating
 D VA presumes service caused multiple sclerosis if signs came during service or within 7 years after.
 - Can lead to monthly VA pay
 - Can lead to VA care for MS
-W Veterans with MS who served at least 90 days and had signs or a diagnosis within 7 years of discharge.
-C Signs count, not only a diagnosis. Old records and statements from people who saw them can help. The MS must have been at least 10% disabling within those 7 years. If it came later, you can still file with medical proof.
-L https://www.va.gov/MS/RESOURCES/What_Are_My_VA_Benefits_for_Multiple_Sclerosis.asp
+W Veterans with MS who served at least 90 days on active duty, without a dishonorable discharge, and had signs or a diagnosis within 7 years of leaving.
+C Signs count, not only a diagnosis. Old records and statements from people who saw them can help. VA's page is titled 1 year, but it lists MS lower down with the 7-year limit. The MS must have been at least 10% disabling in that time. If it came later, you can still file with medical proof.
+L https://www.va.gov/disability/eligibility/illnesses-within-one-year-of-discharge/
 
 @free-va-crisis-care | health | V | dis=N w=5
 N Free emergency care in a suicidal crisis
 A Free
 D VA pays for crisis care at any emergency room, even if you aren't enrolled in VA care.
 - Covers the ambulance and emergency room
-- Up to 30 days in the hospital
+- Up to 30 days in the hospital or crisis housing
 - Up to 90 days of follow-up care
-W Most veterans whose discharge isn't dishonorable. Some with an other than honorable discharge qualify too.
-C In danger now? Call 988 and press 1, or go to the nearest emergency room. Don't wait to work out if you qualify.
-L https://www.va.gov/files/2024-03/COMPACT_ACT_FAQ_508.pdf
+W Veterans with more than 24 months of active duty, or more than 100 days in combat or a contingency operation, whose discharge isn't dishonorable. Also anyone who was sexually assaulted or harassed while serving.
+C In danger now? Call 988 and press 1, or go to the nearest emergency room. Don't wait to work out if you qualify. VA must be told within 72 hours, at 844-724-7842. The hospital should call, but you or a friend can. Urgent care clinics don't count.
+L https://www.va.gov/resources/getting-emergency-care-at-non-va-facilities/
 
 @va-vet-centers | health family | VS | w=5
 N Free private counseling at Vet Centers
@@ -279,7 +288,7 @@ D Counseling in small community offices, apart from VA hospitals.
 - Family can join when it helps the veteran
 W Veterans and service members who deployed to a combat zone, had military sexual trauma, or meet other service rules.
 C Call 877-927-8387 any time.
-L https://www.vetcenter.va.gov/
+L https://www.vetcenter.va.gov/VETCENTER/eligibility.asp
 
 @gaps-oth-discharge-care | health | V | only=OB w=5
 N VA care with an other than honorable discharge
@@ -297,10 +306,11 @@ N Help asking for a discharge upgrade
 A Free tool
 D VA's site gives you step-by-step instructions for asking the military to change a discharge.
 - Gives steps based on your answers
+- PTSD, a brain injury, sexual assault, or sexual orientation can make a strong case
 - VA can also review an other than honorable or bad conduct discharge itself, with no upgrade needed
 W Former service members with a discharge that is not honorable or general.
 C VA's own review rules changed in June 2024. If VA turned you down before then, you can apply again. VA's review doesn't change your DD214.
-L https://www.va.gov/discharge-upgrade-instructions/
+L https://www.va.gov/discharge-upgrade-instructions/introduction/
 
 @family-champva | health family | VSCW | pt=1 w=5
 N Health coverage for family (CHAMPVA)
@@ -330,16 +340,15 @@ W Veterans enrolled in VA health care.
 C Hours and area depend on your VA site. Book early.
 L https://www.va.gov/resources/how-to-request-rides-to-va-health-appointments/
 
-@florida-dental-grant | teeth | V | st=FL max=90 dis=H w=5
+@florida-dental-grant | teeth | V | st=FL max=90 dis=G w=5
 N Florida Veterans Dental Grant
 A Free or low cost
 D Dental care for Florida veterans through clinics the state pays.
 - Exams, fillings and extractions
 - Dentures
-W Florida residents with an honorable discharge and a service-connected rating below 100%. Income up to 400% of the federal poverty level.
-C Slots depend on the clinic in your county. Ask what is covered before treatment starts. If you have no VA rating, ask the clinic if you can still apply.
-L https://www.helpflvets.org/dentalservicelocator
-M About the program | https://www.helpflvets.org/dentalprogram
+W Florida residents discharged under honorable conditions, with a VA rating below 100%. Income up to 400% of the federal poverty level.
+C Call the program at 850-488-4181 before you count on it. Spots are limited, not every county is covered, and one partner has paused new applications.
+L https://www.helpflvets.org/
 
 @free-dental-lifeline-fl | teeth | V | st=FL w=4
 N Donated dental care in Florida
@@ -347,12 +356,12 @@ A Free if accepted
 D Volunteer dentists donate full treatment to people who can't pay.
 - Florida is closed to most new people, but veterans may still apply
 W Veterans with no way to pay for dental care who are over 65, have a permanent disability, or need dental work for a medical reason.
-C There can be a long wait. No emergency or cosmetic work.
-L https://dentallifeline.org/florida
+C The apply button is for everyone, so say you are a veteran. There can be a long wait. No emergency or cosmetic work.
+L https://dentallifeline.org/florida/
 
 @va-dental-class-iv | teeth health | V | dis=N w=5
 N Full VA dental care at 100%, and for some others
-A Free
+A Any needed dental care
 D VA covers any dental care you need.
 - Includes veterans paid at the 100% rate because they can't work (TDIU)
 W Veterans with a service-connected rating of 100%. Former POWs and those with a paid dental disability also get full care.
@@ -370,10 +379,10 @@ L https://www.va.gov/health-care/about-va-health-benefits/dental-care/
 
 @va-dental-180-days | teeth | V | era=new dis=N max=90 w=5
 N One round of VA dental care after you leave service
-A Free, one time
+A One time
 D New veterans can get dental care from VA once.
 - One-time care at a VA dental clinic
-W Veterans with 90 days or more of active duty whose DD214 doesn't show a complete dental exam and all needed treatment before discharge.
+W Veterans with 90 days or more of active duty in the Gulf War era (August 2, 1990 to now), whose DD214 doesn't show a complete dental exam and all needed treatment before discharge.
 C Apply within 180 days of discharge. There is no second chance after that.
 L https://www.va.gov/health-care/about-va-health-benefits/dental-care/
 
@@ -384,8 +393,8 @@ D The GI Bill can pay back the cost of job license and certification tests.
 - Pays even if you fail or retake it
 - Can cover some prep courses
 W Veterans and family members already approved for a GI Bill program that covers tests.
-C It uses up some of your GI Bill time, so a small fee may be worth paying yourself.
-L https://www.va.gov/education/about-gi-bill-benefits/how-to-use-benefits/test-fees/
+C It uses up some of your GI Bill time, so a small fee may be worth paying yourself. Prep courses need proof that you enrolled.
+L https://www.va.gov/education/about-gi-bill-benefits/how-to-use-benefits/licensing-and-certification-tests/
 
 @family-fry-scholarship | school family | W | era=911 w=5
 N Fry Scholarship for survivors
@@ -405,7 +414,7 @@ D VA pays the student each month while they study or train.
 - College, job training and apprenticeships
 - Usually up to 36 months
 W Spouse or child of a veteran who is permanently and totally disabled from service, or who died from a service-connected cause.
-C Older cases have time limits. A child can't get this and be counted as a school child on the veteran's VA pay.
+C No time limit for a child who turned 18 or finished high school on or after August 1, 2023, or for a spouse whose case began on or after that date. Older cases have limits. A child can't get this and be counted as a school child on the veteran's VA pay, and gives up survivor pay (DIC) when they start.
 L https://www.va.gov/family-and-caregiver-benefits/education-and-careers/dependents-education-assistance/
 
 @family-fl-csddv | school family | VSCW | st=FL pt=1 w=5
@@ -414,31 +423,34 @@ A Tuition and required fees at public colleges
 D Florida pays for undergraduate study for the family of some disabled or deceased veterans.
 - Full tuition and required fees at a public college
 - A set amount at a private one
-W Children aged 16 to 22, and spouses married at least 1 year, of a veteran who is 100% permanent and total or who died from service. A widowed spouse must not have remarried and must apply within 5 years of the death.
+W Children aged 16 to 22, and spouses married at least 1 year, of a veteran who is 100% permanent and total or who died from service. Children of prisoners of war or the missing count too. A widowed spouse must not have remarried and must apply within 5 years of the death.
 C Apply by April 1, 2027 for priority. The state has residency rules for the veteran and the student.
 L https://www.floridastudentfinancialaidsg.org/PDF/factsheets/CSDDV.pdf
 M Apply | https://www.floridastudentfinancialaidsg.org/
 
-@family-folds-of-honor | school family | VSCW | min=10 w=4
+@family-folds-of-honor | school family | VSCW | min=70 w=4
 N Folds of Honor scholarships
 A Up to $5,000 a year
 D Private scholarships for the spouses and children of fallen or disabled service members.
-- College
+- College or trade school
 - Private school or tutoring for grades K to 12
-W Spouse or child of a service member who died or was disabled. School-age money needs a 100% rating or a qualifying death. An older sheet says 10% is enough for college, so check this year's rules.
+- Paid to the school, not to you
+W Spouse or child of a service member who died in the line of duty or from a service-connected cause, or of a veteran rated 70% or more. School-age money (K to 12) needs a 100% rating or a qualifying death. For college, an active-duty Purple Heart counts too.
 C Open February 1 to March 31, 2027. Apply again each year.
 L https://foldsofhonor.org/scholarships/military-scholarships/
+M Read the college rules (PDF) | https://foldsofhonor.org/wp-content/uploads/2025/02/Military-Higher-Ed-2025.pdf
 
 @federal-vre-ch31 | work school business | V | min=10 dis=N w=5
 N Job training and school through VR&E (Chapter 31)
 A $837.23 a month for full-time school, plus tuition
 D VA pays for training, school or job help when a service-connected disability limits your work.
-- Tuition, books and supplies
-- A monthly living allowance while you train
+- Tuition, fees, books and supplies
+- A monthly living allowance while you train: $837.23 full time alone, $1,038.49 with one dependent
 - Help starting a business, or living on your own
-W Veterans with a VA rating of 10% or more. A VA counselor must agree that you have a barrier to work.
+W Veterans with a VA rating of 10% or more and no dishonorable discharge. A VA counselor must agree that your disability limits your work.
 C If you left service before 2013, a 12-year limit may apply.
-L https://www.va.gov/careers-employment/vocational-rehabilitation/eligibility/
+L https://www.va.gov/careers-employment/vre/
+M Read VA's program letter (PDF) | https://www.vba.va.gov/pubs/forms/VBA-28-8890-ARE.pdf
 
 @gaps-federal-vra | work | V | dis=G w=4
 N Federal jobs without a public posting (VRA)
@@ -447,20 +459,19 @@ D A federal agency can hire some veterans directly.
 - Skips the public job posting
 - Becomes a regular federal job after 2 years of good work
 W Disabled veterans, those with a campaign or service medal that counts, and anyone who left service in the past 3 years.
-C An agency may use it but doesn't have to. Ask for its Veterans Employment Program Office.
+C An agency may use it but doesn't have to. With less than 15 years of education, you must agree to training. Ask for its Veterans Employment Program Office.
 L https://www.opm.gov/fedshirevets/hiring-officials/strategic-recruitment-and-hiring/veterans/
 M Search jobs | https://www.usajobs.gov/
 
 @free-linkedin-premium | work | VS | w=3
 N One free year of LinkedIn Premium
 A 12 months free
-D Job seekers can still get a free year, but only through three partner nonprofits.
-- Hire Heroes USA
-- Student Veterans of America
-- Hiring Our Heroes
-W Job-seeking veterans, military spouses, and active-duty members close to a job change who use a partner's free career help.
-C You can't get it while you already pay for Premium. First come, first served.
-L https://socialimpact.linkedin.com/programs/veterans/premiumform
+D A free year of LinkedIn Premium after you join a Hiring Our Heroes event or program.
+- 12 months free, one time
+- Ends by itself
+W Veterans, service members and spouses who take part in a Hiring Our Heroes event or program that counts, such as a hiring fair.
+C Codes can run out. If you pay for Premium now, wait until it has fully ended before you use the code.
+L https://www.hiringourheroes.org/career-services/education-networking/linkedin-premium-for-the-military-community/
 
 @family-derived-preference | work family | VSW | w=3
 N A veteran's hiring preference, used by family
@@ -471,25 +482,26 @@ W Spouse of a veteran who can't work in their usual field because of a service d
 C Attach Form SF-15 when you apply. Points don't promise a job.
 L https://www.opm.gov/fedshirevets/veteran-job-seekers/veteran-family-members/
 
-@free-ivmf-o2o | work | VS | w=4
+@free-ivmf-o2o | work | VS | dis=H w=4
 N Free career training and one certification exam (O2O)
 A Free
 D Syracuse University trains people for jobs in business, tech and customer service.
 - Free online courses
 - One paid exam, such as PMP or an IT certification
-W Active duty, selected reserve, veterans and military spouses. The free exam is for people leaving service now, or veterans and spouses who aren't working.
+W Veterans with at least 180 days of active duty and an honorable discharge, service members leaving within 6 months, part-time Guard and Reserve, and spouses. The free exam is for people leaving service now, or veterans and spouses who aren't working.
 C If you have a job you can still take the training, but the exam isn't covered.
-L https://ivmf.syracuse.edu/programs/career-training/getting-started/
+L https://ivmf.syracuse.edu/programs/o2o
 
 @business-vlf-accelerator-grant | business | VS | w=4
-N Veteran Loan Fund business course and grant
-A $3,000 to $5,000
-D Finish a free 8-week online course and get a cash grant for your business.
+N Veteran Loan Fund business course, with a chance at a grant
+A A chance at $3,000 to $5,000
+D A free 8-week online course for business owners. Some who finish can get a cash grant.
 - Business coaching during the course
-- Up to 3 years of free coaching after
+- 3 years of free coaching after
+- A grant for owners who are picked and finish every requirement
 W Veteran and military spouse business owners. A 5-minute check tells you if you fit.
-C Ask if a loan is required before you sign anything. The grant money is limited.
-L https://www.veteranloanfund.com
+C The grant isn't promised, and the money is limited. The site also offers loans, so ask if one is required before you sign anything. The next start date isn't set yet.
+L https://www.veteranloanfund.com/accelerator/
 M Read the announcement | https://www.dreamspring.org/news/dreamspring-joins-veteran-loan-fund-in-launching-accelerator-for-veteran-and-military-spouse-entrepreneurs
 
 @business-fl-local-business-tax | business bills | VSW | st=FL w=4
@@ -498,17 +510,18 @@ A The full local business tax
 D Florida cities and counties can't charge this yearly tax to businesses owned by veterans or their spouses.
 - Removes the old "occupational license" fee
 W Honorably discharged veterans, their spouses, and unremarried surviving spouses who own most of a business with fewer than 100 employees. Spouses of active-duty members who moved here on orders also count.
-C You still need the tax receipt, just without the charge.
-L https://flsenate.gov/Laws/Statutes/2025/Chapter205/All
+C You must ask for it and sign a Request for Fee Exemption, for the city and the county. You still need the tax receipt, just without the charge.
+L https://www.flsenate.gov/Laws/Statutes/2026/205.055
 
 @business-fl-dbpr-hb615-waiver | business work | VSW | st=FL w=4
 N Florida professional license fee waived
 A Your first license fee
 D Florida waives the first license fee for many jobs the state licenses.
 - Contractors, real estate, cosmetology and more
-- Lists no time limit after service
-W Anyone who has served on active duty, plus spouses and surviving spouses.
-C Exam fees and renewals aren't covered. Already licensed in another state? Ask about the military transfer application.
+- No time limit after service
+- Left with an honorable discharge in the last 60 months? A second waiver also drops the application and unlicensed activity fees
+W Anyone who is serving or has served on active duty, plus spouses and surviving spouses who were married to them during that service.
+C Most people still pay the application fee. Neither waiver covers exam fees. Already licensed in another state? Ask about the military transfer application.
 L https://www2.myfloridalicense.com/military-services/veterans-services/
 
 @family-dic-10-year | family bills | W | rw=1 min=100 dis=N w=5
@@ -525,29 +538,29 @@ N Turned down for survivor pay? You may be able to apply again
 A Back pay may go to your first claim date
 D The PACT Act added new conditions tied to toxic exposure, so some old denials can change.
 - Lets you ask VA for a new decision
+- No need to wait for VA to contact you
 W Spouses, children and parents who were denied survivor pay (DIC) for a condition the PACT Act now covers.
 C You have to ask. VA doesn't promise approval.
 L https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/
-M Read VA's article | https://news.va.gov/117331/survivors-eligible-new-benefits-legislation/
 
 @family-month-of-death | family bills | W | w=4
 N The veteran's VA pay for the month of death
 A One month at the veteran's rate
 D A surviving spouse can keep, or get, the VA payment for the month the veteran died.
-- Usually paid without asking
+- One payment, equal to the veteran's VA pay for that month
 W Surviving spouse of a veteran who was getting VA disability pay or pension.
-C If it doesn't come, call VA at 800-827-1000. Payments for later months must go back.
-L https://www.benefits.va.gov/BENEFITS/docs/VASurvivorsKit.pdf
+C VA doesn't always know there is a spouse, so it may not come on its own. If it doesn't, call 800-827-1000. Report the death to VA quickly, because payments for later months must go back.
+L https://www.va.gov/survivors/faqs.asp
 
 @family-accrued-benefits | family bills | W | w=4
 N VA money the veteran was still owed
 A The unpaid amount
 D Family can collect VA money that was owed but not paid before the veteran died.
+- Pays what VA still owed the veteran
 - Lets you step in on an open claim or appeal
-- Can pay back someone who covered the last illness and burial
 W Surviving spouse first, then dependent children, then dependent parents.
-C File within 1 year of the death.
-L https://benefits.va.gov/BENEFITS/factsheets/general/accrued.pdf
+C File within 1 year of the death. Someone who paid for the last illness or burial can be paid back only if there is no spouse, dependent child or dependent parent.
+L https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/accrued-benefits/
 
 @va-burial-allowance | family bills | W | dis=N w=5
 N Money back for burial costs
@@ -557,7 +570,7 @@ D VA helps repay the person who paid for a veteran's burial.
 - A plot
 - Moving the remains
 W Whoever paid for the burial of a veteran who died from a service-connected condition, in VA care, or while getting VA pay, and in some other cases.
-C The $2,000 is for a service-connected death. The $1,032 amounts are for deaths on or after October 1, 2026. Many other claims must be filed within 2 years of burial.
+C VA pays spouses it has on file without a claim. The $2,000 is for a service-connected death. The $1,032 amounts are for deaths on or after October 1, 2026. Many other claims must be filed within 2 years of burial.
 L https://www.va.gov/burials-memorials/veterans-burial-allowance/
 
 @family-veteran-directed-care | family health | VG | dis=N w=5
@@ -586,28 +599,30 @@ N Our Military Kids activity grants
 A $300 per child every 6 months
 D Pays for activities for the children of veterans hurt after 9/11.
 - Sports, arts and camps
-- Tutoring
+- Tutoring and driver's education
+- Up to 4 grants, plus 1 extra, for families of injured veterans
 W Children aged 1 to 18 of a post-9/11 veteran in treatment, with one single rating of 30% or more for a listed condition. Guard and Reserve families can also qualify during a deployment.
 C Paid to the activity, not to you.
-L https://ourmilitarykids.org/apply
+L https://www.ourmilitarykids.org/apply/
 
 @florida-state-park-lifetime-pass | fun family | VW | st=FL min=0 dis=H w=4
 N Free Florida state parks for life
 A Free for life
 D A lifetime entrance pass to Florida state parks.
-- State law calls it a family entrance pass
+- Covers up to 8 people entering together, or 2 at Homosassa Springs and Weeki Wachee
 W Honorably discharged veterans with any service-connected disability. Surviving spouses and parents of those killed in combat also qualify.
 C Get it in person at a staffed park. Camping and tours still cost money.
-L https://m.flsenate.gov/Statutes/258.0145
+L https://www.floridastateparks.org/learn/florida-state-parks-annual-pass
 
 @federal-access-pass | fun | V | w=4
-N Free national parks pass for life
-A Free in person
+N Free national parks pass for a disability
+A Free
 D The Access Pass gets you into more than 2,000 federal parks and recreation sites.
-- Lasts for life
-W US citizens and permanent residents with a permanent disability. A VA letter showing disability benefits is accepted as proof.
-C Parking placards aren't accepted as proof.
-L https://www.fs.usda.gov/managing-land/national-forests-grasslands/accessibility/access-pass
+- Get it in person, or as a digital pass on your phone from Recreation.gov
+- Covers one vehicle, or four people where the site charges per person
+W US citizens and residents with a permanent disability. A VA letter showing disability benefits works as proof. It doesn't have to be 100%.
+C Bring photo ID. No disability? Veterans can ask for the free Military Lifetime Pass.
+L https://www.nps.gov/subjects/accessibility/interagency-access-pass.htm
 
 @florida-hunt-fish-disabled | fun | V | st=FL w=3
 N Free Florida hunting and fishing license
@@ -615,7 +630,7 @@ A Free for 5 years, or 2 years with Social Security papers
 D A resident license to hunt and fish at no cost.
 - Apply online or at a county tax collector
 W Florida residents with an honorable discharge and a service-connected rating of 50% or more, or anyone certified disabled by Social Security, workers' compensation or Railroad Retirement.
-C Hunter safety rules still apply if you were born on or after June 1, 1975.
+C Once you are approved online, log back in to get the license itself. Hunter safety rules still apply if you were born on or after June 1, 1975.
 L https://myfwc.com/license/accessibility/hunt-fish/
 
 @florida-free-airport-parking | fun bills | V | st=FL w=4
@@ -624,8 +639,8 @@ A Free
 D Publicly owned airports in Florida must let some disabled veterans park free.
 - Works at every publicly owned airport in the state
 W Vehicles carrying a disabled veteran, with a Florida disabled veteran plate, special equipment such as a ramp, lift or hand controls, or a Florida Toll Exemption permit.
-C A blue placard alone doesn't count. Look up the airport's own steps before you go.
-L https://m.flsenate.gov/Statutes/316.1964
+C A blue placard alone doesn't count. An airport may limit how many days you park, so look up its steps before you go.
+L https://www.flsenate.gov/Laws/Statutes/2026/316.1964
 
 @family-dic-spouse | family bills | W | dis=N w=6
 N Monthly pay for a surviving spouse (DIC)
@@ -643,6 +658,6 @@ A Brings income up to $12,121 a year for a spouse alone
 D Monthly pay for low-income surviving spouses and children of wartime veterans.
 - The death doesn't have to be linked to service
 - Higher limits apply if you are housebound or need daily help
-W Surviving spouses who haven't remarried, and unmarried children, of a veteran with wartime service. Income and net worth must be under the limits.
+W Surviving spouses who haven't remarried and lived with the veteran until the death, with some exceptions, and unmarried children, of a veteran with wartime service. Net worth must be under $169,593, and income under the limit.
 C Giving away or selling assets below value can bring a penalty of up to 5 years. Be wary of anyone who charges to move your assets.
-L https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/survivors-pension/rates/
+L https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/survivors-pension/
