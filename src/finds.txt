@@ -21,6 +21,18 @@ C A combined 100% made of several smaller ratings is not enough by itself.
 L https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/
 M Read the rule | https://www.ecfr.gov/current/title-38/section-3.350
 
+@va-smc-high | bills health | V | min=100 dis=N w=4
+N Top VA pay for daily care needs (SMC-R and SMC-T), with a new $833.33 added
+A $833.33 more a month from January 1, 2027
+D The highest VA monthly rates, for veterans whose service-connected conditions mean they need another person's help every day.
+- SMC-R.1 pays $10,180.65 a month for a veteran alone
+- SMC-R.2 and SMC-T pay $11,677.45 a month for a veteran alone
+- A new law adds $833.33 a month on top of these, about $10,000 a year
+W Veterans with very severe service-connected losses who also need daily help with things like dressing, eating and bathing (level R), or who need that help because of a brain injury and would otherwise need a hospital or nursing home (level T).
+C The $833.33 goes only to levels R and T, not to lower levels such as K, L or S. The law tells VA to add it, but VA's rate page didn't show it yet when we checked. To ask for level R or T, file a claim with VA Form 21-2680, filled in by a doctor.
+L https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/
+M Read the new law | https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/html/BILLS-119hr9237enr.htm
+
 @gaps-guard-reserve-training-injury | bills health | V | dis=N w=4
 N VA disability pay for Guard and Reserve training injuries
 A Depends on the rating

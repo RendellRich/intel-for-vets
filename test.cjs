@@ -1,9 +1,9 @@
 const {chromium}=require(process.env.PW||'playwright');
 // [answers, must show, must not show]
 const P=[
-['FL vet 100 PT honorable post911',{who:'V',st:'FL',rate:'pt',era:['5'],dis:'H'},'florida-homestead-total-pt va-dental-class-iv federal-tpd-discharge florida-hunt-fish-disabled va-smc-s federal-access-pass family-champva family-dea-ch35','florida-dental-grant va-tdiu family-dic-10-year va-dental-180-days gaps-oth-discharge-care'],
+['FL vet 100 PT honorable post911',{who:'V',st:'FL',rate:'pt',era:['5'],dis:'H'},'florida-homestead-total-pt va-dental-class-iv federal-tpd-discharge florida-hunt-fish-disabled va-smc-s va-smc-high federal-access-pass family-champva family-dea-ch35','florida-dental-grant va-tdiu family-dic-10-year va-dental-180-days gaps-oth-discharge-care'],
 ['FL vet no rating, teeth',{who:'V',st:'FL',rate:'none',dis:'H',need:['teeth']},'florida-dental-grant free-dental-lifeline-fl','va-clothing-allowance florida-property-5000-10pct florida-state-park-lifetime-pass'],
-['GA vet 70',{who:'V',st:'GA',rate:'70',dis:'H'},'va-tdiu family-add-dependents va-hisa','florida-dental-grant florida-free-airport-parking business-fl-local-business-tax'],
+['GA vet 70',{who:'V',st:'GA',rate:'70',dis:'H'},'va-tdiu family-add-dependents va-hisa','va-smc-high florida-dental-grant florida-free-airport-parking business-fl-local-business-tax'],
 ['OTH vet FL',{who:'V',st:'FL',rate:'none',dis:'O'},'gaps-oth-discharge-care federal-discharge-upgrade va-vet-centers free-va-crisis-care grants-t2t-case-management','florida-dental-grant grants-project-vetrelief gaps-federal-vra'],
 ['Dishonorable',{who:'V',dis:'D'},'federal-discharge-upgrade','va-hisa va-tdiu grants-t2t-case-management gaps-oth-discharge-care'],
 ['Bad conduct',{who:'V',dis:'B'},'gaps-oth-discharge-care federal-discharge-upgrade','florida-homestead-total-pt'],
@@ -20,6 +20,7 @@ const P=[
 ['Spouse of PT vet FL',{who:'S',st:'FL',rate:'pt',dis:'H'},'family-champva family-dea-ch35 family-fl-csddv family-derived-preference business-fl-local-business-tax florida-homestead-total-pt','family-dic-10-year family-month-of-death'],
 ['Spouse of 30 vet',{who:'S',rate:'30'},'family-add-dependents free-ivmf-o2o','family-champva family-dea-ch35 family-folds-of-honor'],
 ['Child of PT vet TX',{who:'C',st:'TX',rate:'pt',need:['school']},'family-dea-ch35 family-champva family-folds-of-honor','family-fl-csddv family-dic-10-year'],
+['Caregiver of 100 vet',{who:'G',rate:'100'},'va-smc-high family-pcafc','family-dic-10-year'],
 ['Caregiver of 70 vet',{who:'G',rate:'70'},'family-pcafc family-hope-fund family-veteran-directed-care va-hisa','family-dic-10-year family-champva'],
 ['Caregiver of 30 vet',{who:'G',rate:'30'},'family-hope-fund family-veteran-directed-care','family-pcafc'],
 ['Survivor, vet 100',{who:'W',rate:'100',dis:'H'},'family-dic-spouse family-dic-10-year va-burial-allowance family-accrued-benefits family-month-of-death gaps-pact-act-dic-reapply family-champva','va-hisa va-hearing-aids va-tdiu'],
