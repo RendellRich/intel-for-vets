@@ -78,14 +78,17 @@ C VA may check on your work. Steady work can end it.
 L https://www.va.gov/disability/eligibility/special-claims/unemployability/
 
 @va-crsc | bills | V | min=10 dis=N w=3
-N Combat-Related Special Compensation (CRSC)
+N Combat-related military retired pay (CRSC and the new Star Act rule)
 A Depends on your rating and retired pay
-D Tax-free monthly pay from the military that makes up for retired pay you lost to VA pay.
-- Paid by your branch of service, not VA
+D Two ways for military retirees with combat-related disabilities to get back retired pay they lost to VA pay.
+- CRSC: tax-free monthly pay from your branch of service
+- New: medical retirees can get full retired pay and VA pay together, with any number of years served
+- The new rule covers months that start on or after December 28, 2026, so January 2027 is the first
 - Training and hazardous duty can count as combat-related
-W Military retirees, including medical retirees, with a combat-related rating of 10% or more whose retired pay is cut.
-C To get full back pay, file within 6 years of the VA decision or of becoming entitled to retired pay, whichever comes first. A bill passed by Congress (H.R. 9237) could let some medical retirees keep both payments. It was not signed when we checked on December 28, 2026.
+W CRSC: military retirees, including medical retirees, with a combat-related rating of 10% or more whose retired pay is cut. New rule: people medically retired (Chapter 61) with a combat-related disability.
+C The new law was signed December 28, 2026, and we found no official steps for it yet. It has no back pay for earlier months. For full CRSC back pay, file within 6 years of the VA decision or of becoming entitled to retired pay, whichever comes first.
 L https://www.va.gov/resources/combat-related-special-compensation-crsc/
+M Read the new law | https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/html/BILLS-119hr9237enr.htm
 
 @va-tsgli-retro | bills | V | era=911 w=4
 N One-time payment for a serious injury (TSGLI)
@@ -211,8 +214,9 @@ D Veterans getting VA disability pay don't owe the VA loan funding fee, and may 
 - Drops the fee on a new loan
 - Refunds the fee if your disability pay was dated back to before closing
 W Veterans who get VA disability pay, or could but take retirement or active-duty pay instead. Also surviving spouses getting survivor pay (DIC), service members with a proposed rating issued before closing, and active-duty Purple Heart recipients.
-C For a refund, call a VA loan center at 877-827-3702. A proposed rating issued after closing doesn't count.
+C For a refund, call a VA loan center at 877-827-3702. A proposed rating issued after closing doesn't count. The law signed December 28, 2026 didn't change who skips the fee. It opened VA loans to some Guard and Reserve members with as little as 14 days of active duty, who pay 1 point more.
 L https://www.va.gov/housing-assistance/home-loans/funding-fee-and-closing-costs/
+M Read the new law | https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/html/BILLS-119hr9237enr.htm
 
 @florida-homestead-total-pt | home bills | VW | st=FL pt=1 dis=H w=5
 N No Florida property tax on your home
@@ -526,12 +530,14 @@ L https://www2.myfloridalicense.com/military-services/veterans-services/
 
 @family-dic-10-year | family bills | W | rw=1 min=100 dis=N w=5
 N Survivor pay after 10 years at total (DIC)
-A $1,760.53 a month for a spouse
+A $1,760.53 a month or more for a spouse
 D Survivors can get monthly pay even when the death had nothing to do with service.
 - Same amount as other survivor pay
-W Survivors of a veteran who was rated totally disabled for at least 10 years before death. Shorter times count in some cases.
-C The date the total rating started matters. Keep the rating letters where the family can find them.
-L https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation
+- Adds $373.84 a month for a spouse if the total rating and the marriage both lasted the last 8 years
+W Surviving spouse or child of a veteran who was rated totally disabled for at least 10 years before death. Also counts if it was since leaving service and at least 5 years, or 1 year for some former POWs. A spouse must meet marriage rules.
+C The date the total rating started matters. Keep the rating letters where the family can find them. Under a law signed December 28, 2026, remarrying no longer ends this pay for a spouse.
+L https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/
+M Read the new law | https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/html/BILLS-119hr9237enr.htm
 
 @gaps-pact-act-dic-reapply | family bills | W | dis=N w=4
 N Turned down for survivor pay? You may be able to apply again
@@ -588,11 +594,13 @@ N Monthly pay for family caregivers (PCAFC)
 A A monthly stipend based on area and level of care
 D VA pays the main caregiver of a veteran who needs daily hands-on care.
 - Health coverage if you have none
-- Counseling and travel help
-- At least 30 days of respite a year
-W Caregivers, 18 or older, of a veteran rated 70% or more who needs in-person care for at least 6 months in a row. The caregiver must be family, or live full time with the veteran or be willing to.
-C The rating alone isn't enough. VA judges the daily care need. Help line: 855-260-3274.
-L https://www.caregiver.va.gov/support/support_benefits.asp
+- Counseling, travel help and at least 30 days of respite a year
+- New by law: up to $1,000 over a lifetime for certification or relicensing fees
+- New by law: health coverage for up to 180 days after you leave the program
+W Caregivers, 18 or older, of a veteran rated 70% or more who is enrolled in VA health care and needs in-person care for at least 6 months in a row. The caregiver must be family, or live full time with the veteran or be willing to.
+C The rating alone isn't enough. VA judges the daily care need. The two new parts are for the main caregiver and were signed December 28, 2026, so VA may not have them set up yet. Help line: 855-260-3274.
+L https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/
+M Read the new law | https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/html/BILLS-119hr9237enr.htm
 
 @family-our-military-kids | family fun | VSC | era=911 w=4
 N Our Military Kids activity grants
@@ -644,13 +652,16 @@ L https://www.flsenate.gov/Laws/Statutes/2026/316.1964
 
 @family-dic-spouse | family bills | W | dis=N w=6
 N Monthly pay for a surviving spouse (DIC)
-A $1,760.53 a month
+A $1,760.53 a month or more
 D Tax-free monthly pay when a veteran's death was linked to service.
 - Adds $436.15 a month for each child under 18
+- Adds $373.84 a month if the veteran was totally disabled, and you were married, for the last 8 years
+- A new law may add that same $373.84 for ALS deaths on or after October 1, 2022
 - Can also be paid if the veteran was rated totally disabled for long enough
 W Surviving spouse who lived with the veteran until death, or was separated through no fault of their own. You must have been married at least 1 year, had a child together, or married within 15 years of discharge.
-C You must ask for it in most cases. Send VA an "intent to file" first to protect your start date. Remarrying at 55 or older may not end it.
+C A law signed December 28, 2026 ends the rule that stopped this pay for spouses who remarried young. If that cost you this pay, ask VA again. The law also adds a small raise from December 1, 2026. VA's rate page didn't show it yet when we checked. Send VA an "intent to file" first to protect your start date.
 L https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/
+M Read the new law | https://www.govinfo.gov/content/pkg/BILLS-119hr9237enr/html/BILLS-119hr9237enr.htm
 
 @family-survivors-pension | family bills | W | dis=N era=war w=5
 N VA Survivors Pension
